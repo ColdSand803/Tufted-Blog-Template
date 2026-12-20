@@ -2,7 +2,7 @@
 #show: template.with(
   title: "Edward R. Tufte",
   description: "CV of Edward R. Tufte",
-  lang: "en"
+  lang: "en",
 )
 #import "@preview/citegeist:0.2.2": load-bibliography
 
