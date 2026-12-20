@@ -2,6 +2,10 @@
 
 [中文版本](CHANGELOG.md)
 
+## Develop
+
+- Fix: Long headings now wrap at the text column width instead of extending into the margin
+
 ## v1.5.0
 
 ### Features
