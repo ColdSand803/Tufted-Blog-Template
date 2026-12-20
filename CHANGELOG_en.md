@@ -5,6 +5,7 @@
 ## Develop
 
 - Fix: Long headings now wrap at the text column width instead of extending into the margin
+- Fix: Inline code in quotes now uses the quote's text color in dark mode
 
 ## v1.5.0
 
