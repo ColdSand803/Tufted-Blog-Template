@@ -6,6 +6,7 @@
 
 - Fix: Long headings now wrap at the text column width instead of extending into the margin
 - Fix: Inline code in quotes now uses the quote's text color in dark mode
+- Fix: Images on the web now follow the `width` and `height` set in `image()`, with percentage widths relative to the text column, figure, or margin note
 - Style: Inline code is now 0.8 times the size of the surrounding text, matching the visual size of body text
 - Style: Footnote number links no longer show an underline
 

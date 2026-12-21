@@ -223,7 +223,9 @@ You can use `tufted.full-width()` to display content in full width, for example,
 
 You can use `figure()` to add a caption for any content, especially images and tables. The caption will also appear in the margin.
 
-Use `image()` to insert images. You can control size with `width` and `height`. For example, `figure + image`:
+Use `image()` to insert images. You can control size with `width` and `height`. On the web, percentage widths are relative to the column the image is in: `width: 50%` in the main text is half the text column, while in a margin note or `tufted.full-width()` it is relative to the note or the full-width area. Images never overflow their column and are scaled down proportionally when needed.
+
+For example, `figure + image`:
 
 #figure(caption: "Another duck.")[
   #image("../../imgs/tufted-duck-female-with-duckling.webp", width: 250pt)

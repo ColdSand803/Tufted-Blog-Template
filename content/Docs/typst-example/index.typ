@@ -222,7 +222,9 @@
 
 你可以使用 `figure()` 函数来为任意的内容添加标题信息，特别是图片和表格，这也会显示在侧边栏中。
 
-使用 `image()` 函数可以添加图片，使用 `width`、`height` 参数可以控制大小，例如 `figure + image`：
+使用 `image()` 函数可以添加图片，使用 `width`、`height` 参数可以控制大小。在网页中，百分比宽度相对于图片所在的栏：正文中的 `width: 50%` 是正文栏宽度的一半，放在边注或 `tufted.full-width()` 中时则相对于边注或全宽区域。图片不会超出所在的栏，必要时会等比缩小。
+
+例如 `figure + image`：
 
 #figure(caption: "这也是鸭鸭。")[
   #image("../../imgs/tufted-duck-female-with-duckling.webp", width: 250pt)
