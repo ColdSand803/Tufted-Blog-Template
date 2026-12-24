@@ -13,7 +13,7 @@
 
 这是一个基于 [Typst](https://typst.app/) 和 [Tufted](https://github.com/vsheg/tufted) 的静态网站构建模板，手把手教你搭建简洁、美观的个人网站、博客和简历设计。
 
-如果你想快速体验网站样式效果，可以访问 [示例网站](https://tufted-blog.pages.dev/) 。
+如果你想快速体验网站样式效果，可以访问 [示例网站](https://tufted-blog.yousa-mirage.com) 。
 更新记录可见 [Changelog](CHANGELOG.md) 。
 
 ![Tufted website](content/imgs/devices.webp)
@@ -182,7 +182,7 @@ python build.py preview
 
 </details>
 
-默认模板的在线效果可参考 [示例网站](https://tufted-blog.pages.dev/)。如果你刚开始接触 Typst，可以参考项目 [Wiki 页](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/Typst-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8%E8%B5%84%E6%96%99) 的资料快速入门。
+默认模板的在线效果可参考 [示例网站](https://tufted-blog.yousa-mirage.com)。如果你刚开始接触 Typst，可以参考项目 [Wiki 页](https://github.com/Yousa-Mirage/Tufted-Blog-Template/wiki/Typst-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8%E8%B5%84%E6%96%99) 的资料快速入门。
 
 ### 4. 使用 Typst 编写网页与部署网站
 
